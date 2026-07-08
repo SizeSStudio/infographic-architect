@@ -1,6 +1,7 @@
 ---
 name: infographic-architect
-description: Create polished, editable architecture infographics and reusable SVG templates for proposals, product narratives, command-center concepts, technical solutions, layered platforms, event-bus architectures, deployment topologies, and agent-driven systems. Use when the user asks to make or improve an infographic, 架构图, 信息图, 方案总览图, 技术架构图, 智能体协作图, PPT architecture slide, 多智能体架构图, or when a normal diagram is too plain and the output needs presentation-grade visual hierarchy.
+description: >
+  Create polished, editable architecture infographics and one-stop diagram-to-infographic transformations for proposals, product narratives, command-center concepts, technical solutions, layered platforms, event-bus architectures, deployment topologies, agent-driven systems, and data/story charts. Use when the user asks to make or improve an infographic, 架构图, 信息图, 方案总览图, 技术架构图, 智能体协作图, PPT architecture slide, 多智能体架构图, flowchart, swimlane, sequence diagram, C4, dataflow, timeline, org chart, SWOT, fishbone, journey, Kanban, Sankey, statistical chart, Mermaid/DOT conversion, or when a normal diagram is too plain and the output needs presentation-grade visual hierarchy.
 ---
 
 # Infographic Architect
@@ -9,7 +10,7 @@ description: Create polished, editable architecture infographics and reusable SV
 
 Turn complex solution content into a presentation-grade information graphic: editable SVG when structure and later editing matter, or a generated raster image when the scene is too visually dense or illustrative to author reliably as SVG.
 
-This skill is not a generic diagram tool. It is for executive/presales slides where the graphic itself must explain a system, mechanism, architecture, operating model, or agent workflow.
+This skill understands diagram source as raw structure and transforms it into an executive/presales visual. It is for slides where the graphic itself must explain a system, mechanism, architecture, operating model, analytical comparison, or agent workflow.
 
 ## Workflow
 
@@ -22,14 +23,21 @@ This skill is not a generic diagram tool. It is for executive/presales slides wh
    - scenario network
    - event bus or integration topology
    - deployment or infrastructure topology
+   - workflow, swimlane, sequence, state, C4, dataflow, or network diagram
+   - timeline, roadmap, org chart, journey, decision tree, or method map
+   - comparison, distribution, proportion, matrix, Sankey, or risk chart
    - implementation roadmap
 2. Read the matching reference:
+   - For Mermaid/DOT understanding, diagram-to-infographic transformation, chart families, and examples, read `references/diagram-transformation.md`.
    - For layout patterns, read `references/visual-grammar.md`.
    - For intelligent-agent platform narratives, read `references/agent-narratives.md`.
    - To start from a reusable skeleton, read `references/template-catalog.md` and copy one SVG from `assets/templates/`.
    - Before finalizing, read `references/visual-qa.md`.
 3. Pick the rendering mode:
-   - Use editable SVG for architecture, flows, layers, object models, loops, matrices, and roadmap diagrams.
+   - Use editable SVG for architecture, flows, layers, object models, loops, matrices, roadmaps, and most PPT diagrams.
+   - Use PNG only when the output is for a Markdown/report asset and editability is not required.
+   - Use HTML when the user asks for an embeddable interactive or rich document visual.
+   - Use Mermaid/DSL only when the user explicitly asks for text-diffable diagram source.
    - Use generated raster imagery for immersive scene backgrounds, dense illustrated maps, or object-rich visuals where editability is less important than visual realism.
    - For PPT work, prefer SVG unless the user explicitly accepts raster or the visual cannot be made cleanly as SVG.
 4. Build a one-screen composition first:
@@ -43,6 +51,14 @@ This skill is not a generic diagram tool. It is for executive/presales slides wh
    - If exporting to PPT, inspect an exported-slide screenshot as well as the SVG screenshot.
    - Check for text collisions, line crossings, clipped labels, weak reading order, and over-dense microcopy.
    - Run `scripts/svg_infographic_lint.py <svg-or-directory>` when working with local SVG files.
+
+## Diagram Transformation
+
+When the user provides Mermaid, DOT, or a plain diagram request, treat it as source material for an infographic, not as final artwork. Read `references/diagram-transformation.md`, understand the intent and structure, then redraw it with presentation-grade hierarchy.
+
+For Mermaid or DOT, interpret the structure first: nodes, edges, labels, groups, participants, states, tasks, metrics, and implied narrative. Recompose it into this skill's style instead of copying the source layout or blindly rendering the raw syntax, unless the user explicitly asks for Mermaid/DSL output.
+
+For statistical charts inside a proposal slide, treat the chart as a message-bearing module. Add only enough axes, labels, legends, and callouts to support the slide's conclusion; avoid dashboard clutter.
 
 ## SVG Authoring Rules
 

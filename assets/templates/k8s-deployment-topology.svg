@@ -32,7 +32,7 @@
     <rect x="282" y="22" width="548" height="32" rx="8" fill="#174EA6"/>
     <text x="556" y="46" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">API Gateway</text>
     <text x="370" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Security</text>
-    <text x="470" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Routing</text>
+    <text x="470" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Traffic</text>
     <text x="586" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">AuthN / AuthZ</text>
     <text x="704" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Rate Limit</text>
     <text x="800" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">API</text>

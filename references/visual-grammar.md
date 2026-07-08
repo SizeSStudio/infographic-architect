@@ -13,7 +13,7 @@ Use these patterns for presentation-grade architecture infographics.
 | Explain governance | Decision matrix | 3 columns max; show authority boundary and output artifact. |
 | Explain rollout | Roadmap ladder | 4-6 milestones; each milestone must have concrete output. |
 | Explain scenario operations | Network map | Nodes are places or states; thick arrows show dominant movement. |
-| Explain agent reuse across domains | Methodology triptych | Three vertical panels: decision route, memory/human loop, cross-domain migration; add bottom capability strip. |
+| Explain agent reuse across domains | Methodology triptych | Three vertical panels: decision path, memory/human loop, cross-domain migration; add bottom capability strip. |
 | Explain predictive platform logic | World-model flow | Inputs -> graph/time-space builder -> model stack -> outputs; add runtime and domain-adaptation bands. |
 | Explain integration architecture | Event bus map | Central bus with portals, platform services, audit ledger, protocol legend. |
 | Explain deployment architecture | Infrastructure topology | Gateway -> cluster -> data/messaging with side rails for monitoring, backup, DR. |
@@ -60,7 +60,7 @@ Use these patterns for presentation-grade architecture infographics.
 
 ## Template Patterns
 
-- Three-column methodology: left ladder for deterministic route, center loop for human-in-the-loop memory, right stack for migration/reuse. Use a bottom strip for shared engineering capabilities.
+- Three-column methodology: left ladder for deterministic decision path, center loop for human-in-the-loop memory, right stack for migration/reuse. Use a bottom strip for shared engineering capabilities.
 - World-model flow: keep the spatial graph central and visual; model stack should be three large horizontal modules; outputs should be a right rail of small cards.
 - Nexus command center: place orchestrator in the center, memory on the left, execution on the right, and learning/safety loops along the bottom.
 - Layered platform: horizontal bands work best when each band has one large left icon and 4-6 equal modules. Put governance as a right-side vertical rail.

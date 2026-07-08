@@ -1,12 +1,12 @@
 # Infographic Architect
 
-Codex skill for creating polished, editable architecture infographics for proposals, executive decks, product narratives, technical solutions, and agent-driven system diagrams.
+Codex skill for creating polished, editable architecture infographics for proposals, executive decks, product narratives, technical solutions, agent-driven systems, and one-stop Mermaid/diagram-to-infographic transformation.
 
 This repository is packaged as a Codex skill. The actual agent instructions live in [`SKILL.md`](./SKILL.md); this README is for humans who need to install, share, or update the skill.
 
 ## What It Is For
 
-Use this skill when a normal flowchart is too plain and the output needs presentation-grade visual hierarchy, for example:
+Use this skill when a normal diagram is too plain and the output needs presentation-grade visual hierarchy, for example:
 
 - architecture overview diagrams
 - solution and presales infographics
@@ -16,8 +16,10 @@ Use this skill when a normal flowchart is too plain and the output needs present
 - layered platform architecture
 - Kubernetes and deployment topology
 - world-model, prediction, and risk-analysis diagrams
+- Mermaid or DOT diagrams inside documents that need to be understood and redrawn as high-grade visuals
+- flowcharts, swimlanes, sequence diagrams, timelines, roadmaps, Sankey charts, comparison charts, and other diagram-led PPT visuals
 
-The skill favors editable SVG templates so the output can be reused in PowerPoint, Keynote, Figma, or other slide workflows.
+The skill favors editable SVG templates so the output can be reused in PowerPoint, Keynote, Figma, or other slide workflows. Mermaid and DOT inputs are treated as semantic source material, not visual layouts to copy.
 
 ## Installation
 
@@ -50,7 +52,13 @@ Chinese prompts work as well:
 用 infographic-architect 做一张多智能体协同架构图，适合放进售前方案 PPT。
 ```
 
-Codex should then load `SKILL.md`, choose the relevant references, and either start from a reusable SVG template or create a new SVG layout.
+Codex should then load `SKILL.md`, understand the underlying structure and story, and either start from a reusable SVG template or create a new SVG layout.
+
+For Mermaid or DOT in a document, ask for transformation rather than raw rendering:
+
+```text
+用 infographic-architect 理解这段 mermaid，不要照抄布局，重画成适合方案 PPT 的高级信息图。
+```
 
 ## Included Templates
 
@@ -66,6 +74,8 @@ Reusable SVG skeletons are under [`assets/templates/`](./assets/templates/):
 | `k8s-deployment-topology.svg` | API gateway, Kubernetes, data stores, monitoring, backup, DR |
 
 Template selection guidance is in [`references/template-catalog.md`](./references/template-catalog.md).
+
+Diagram and Mermaid transformation guidance is in [`references/diagram-transformation.md`](./references/diagram-transformation.md).
 
 ## Quality Checks
 
@@ -96,9 +106,10 @@ When changing templates or references:
 
 1. Keep `SKILL.md` concise and move detailed guidance into `references/`.
 2. Keep SVG templates editable and presentation-safe at `1280x720`.
-3. Run `python3 scripts/svg_infographic_lint.py assets/templates`.
-4. Render changed templates at full size and check for text overlap, line crossings, and cramped labels.
-5. Commit the changes and push to GitHub.
+3. For Mermaid/DOT support, preserve the principle: understand first, redraw second.
+4. Run `python3 scripts/svg_infographic_lint.py assets/templates`.
+5. Render changed templates at full size and check for text overlap, line crossings, and cramped labels.
+6. Commit the changes and push to GitHub.
 
 ## Access
 

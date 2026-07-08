@@ -6,7 +6,7 @@ Use this catalog when an architecture infographic can start from a reusable skel
 
 | Template | Use When | Reference Shape |
 | --- | --- | --- |
-| `three-column-method-loop.svg` | Explaining a reusable methodology, decision route, memory system, or cross-domain migration | Three vertical panels plus bottom capability strip |
+| `three-column-method-loop.svg` | Explaining a reusable methodology, decision path, memory system, or cross-domain migration | Three vertical panels plus bottom capability strip |
 | `world-model-flow.svg` | Explaining predictive systems, time-space models, flow networks, route scoring, or risk forecasting | Left inputs, graph builder, model stack, right output rail, bottom adaptation band |
 | `nexus-agent-command.svg` | Explaining multi-agent orchestration, self-improving command, memory, execution, and safety | Top event strip, central orchestrator, left memory, right execution, bottom learning loop |
 | `layered-agent-platform.svg` | Explaining a product/platform architecture to executives | Workbench/portal top, reasoning/world/memory/facts/source bands, right governance rail |
