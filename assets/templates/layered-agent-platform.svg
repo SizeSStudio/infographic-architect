@@ -1,105 +1,105 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <defs>
     <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
-      <path d="M0,0 L10,5 L0,10 Z" fill="#174EA6"/>
+      <path d="M0,0 L10,5 L0,10 Z" fill="#001BA6"/>
     </marker>
   </defs>
   <rect width="1280" height="720" fill="#FFFFFF"/>
 
   <g id="top-workbenches">
-    <rect x="36" y="24" width="558" height="96" rx="8" fill="#F8FBFF" stroke="#174EA6" stroke-width="1.5"/>
-    <text x="315" y="56" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="27" font-weight="800" fill="#174EA6">Staff Workbench</text>
-    <text x="315" y="92" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#101828">态势感知 / 决策支持 / 案件管理 / 协同</text>
-    <rect x="614" y="24" width="456" height="96" rx="8" fill="#FFFCFF" stroke="#6B3A8E" stroke-width="1.5"/>
-    <text x="842" y="56" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="27" font-weight="800" fill="#6B3A8E">Partner Portal</text>
-    <text x="842" y="92" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#101828">信息共享 / 任务协同 / 通知 / 自服务</text>
+    <rect x="36" y="24" width="558" height="96" rx="8" fill="#F4F6FB" stroke="#001BA6" stroke-width="1.5"/>
+    <text x="315" y="56" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="27" font-weight="800" fill="#001BA6">Staff Workbench</text>
+    <text x="315" y="92" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#1A1D2E">态势感知 / 决策支持 / 案件管理 / 协同</text>
+    <rect x="614" y="24" width="456" height="96" rx="8" fill="#F4F6FB" stroke="#0047BB" stroke-width="1.5"/>
+    <text x="842" y="56" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="27" font-weight="800" fill="#0047BB">Partner Portal</text>
+    <text x="842" y="92" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#1A1D2E">信息共享 / 任务协同 / 通知 / 自服务</text>
   </g>
 
   <g id="platform-bands">
-    <line x1="315" y1="120" x2="315" y2="146" stroke="#174EA6" stroke-width="2" marker-end="url(#arrowBlue)"/>
-    <line x1="842" y1="120" x2="842" y2="146" stroke="#174EA6" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <line x1="315" y1="120" x2="315" y2="146" stroke="#001BA6" stroke-width="2" marker-end="url(#arrowBlue)"/>
+    <line x1="842" y1="120" x2="842" y2="146" stroke="#001BA6" stroke-width="2" marker-end="url(#arrowBlue)"/>
     <g id="reasoning-band">
-      <rect x="36" y="150" width="1034" height="88" rx="8" fill="#F0FBFA" stroke="#167B73" stroke-width="1.5"/>
-      <text x="553" y="180" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#167B73">Multi-Agent Reasoning</text>
-      <rect x="160" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#9ECBC5"/>
-      <text x="226" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">感知理解</text>
-      <rect x="318" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#9ECBC5"/>
-      <text x="384" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">目标分解</text>
-      <rect x="476" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#9ECBC5"/>
-      <text x="542" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">计划生成</text>
-      <rect x="634" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#9ECBC5"/>
-      <text x="700" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">行动编排</text>
-      <rect x="792" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#9ECBC5"/>
-      <text x="858" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">持续学习</text>
+      <rect x="36" y="150" width="1034" height="88" rx="8" fill="#F4F6FB" stroke="#00B700" stroke-width="1.5"/>
+      <text x="553" y="180" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#00B700">Multi-Agent Reasoning</text>
+      <rect x="160" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="226" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">感知理解</text>
+      <rect x="318" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="384" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">目标分解</text>
+      <rect x="476" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="542" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">计划生成</text>
+      <rect x="634" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="700" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">行动编排</text>
+      <rect x="792" y="196" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="858" y="215" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">持续学习</text>
     </g>
     <g id="world-band">
-      <rect x="36" y="254" width="1034" height="88" rx="8" fill="#F8FBFF" stroke="#174EA6" stroke-width="1.5"/>
-      <text x="553" y="284" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#174EA6">World Model</text>
-      <rect x="160" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="235" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">实体关系图</text>
-      <rect x="336" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="411" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">数字孪生</text>
-      <rect x="512" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="587" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">上下文状态</text>
-      <rect x="688" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="763" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">仿真推演</text>
-      <rect x="864" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="939" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">影响分析</text>
+      <rect x="36" y="254" width="1034" height="88" rx="8" fill="#F4F6FB" stroke="#001BA6" stroke-width="1.5"/>
+      <text x="553" y="284" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#001BA6">World Model</text>
+      <rect x="160" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="235" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">实体关系图</text>
+      <rect x="336" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="411" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">数字孪生</text>
+      <rect x="512" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="587" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">上下文状态</text>
+      <rect x="688" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="763" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">仿真推演</text>
+      <rect x="864" y="300" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="939" y="319" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">影响分析</text>
     </g>
     <g id="memory-band">
-      <rect x="36" y="358" width="1034" height="88" rx="8" fill="#FFF8F2" stroke="#B7791F" stroke-width="1.5"/>
-      <text x="553" y="388" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#B7791F">Memory &amp; Knowledge</text>
-      <rect x="160" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E9C88B"/>
-      <text x="235" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">长期记忆</text>
-      <rect x="336" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E9C88B"/>
-      <text x="411" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">业务知识</text>
-      <rect x="512" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E9C88B"/>
-      <text x="587" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">规则政策</text>
-      <rect x="688" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E9C88B"/>
-      <text x="763" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">经验复盘</text>
-      <rect x="864" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#E9C88B"/>
-      <text x="939" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">模型注册</text>
+      <rect x="36" y="358" width="1034" height="88" rx="8" fill="#F4F6FB" stroke="#0084D4" stroke-width="1.5"/>
+      <text x="553" y="388" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#0084D4">Memory &amp; Knowledge</text>
+      <rect x="160" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="235" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">长期记忆</text>
+      <rect x="336" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="411" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">业务知识</text>
+      <rect x="512" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="587" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">规则政策</text>
+      <rect x="688" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="763" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">经验复盘</text>
+      <rect x="864" y="404" width="150" height="28" rx="6" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="939" y="423" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#1A1D2E">模型注册</text>
     </g>
     <g id="facts-band">
-      <rect x="36" y="462" width="1034" height="78" rx="8" fill="#F8FBFF" stroke="#174EA6" stroke-width="1.5"/>
-      <text x="553" y="488" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" font-weight="800" fill="#174EA6">Standard Facts</text>
-      <rect x="160" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="240" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">接入校验</text>
-      <rect x="350" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="430" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">清洗归一</text>
-      <rect x="540" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="620" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">主数据管理</text>
-      <rect x="730" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="810" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">编码体系</text>
-      <rect x="920" y="504" width="120" height="24" rx="6" fill="#FFFFFF" stroke="#9DB7DE"/>
-      <text x="980" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">血缘溯源</text>
+      <rect x="36" y="462" width="1034" height="78" rx="8" fill="#F4F6FB" stroke="#001BA6" stroke-width="1.5"/>
+      <text x="553" y="488" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" font-weight="800" fill="#001BA6">Standard Facts</text>
+      <rect x="160" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="240" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#1A1D2E">接入校验</text>
+      <rect x="350" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="430" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#1A1D2E">清洗归一</text>
+      <rect x="540" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="620" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#1A1D2E">主数据管理</text>
+      <rect x="730" y="504" width="160" height="24" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="810" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#1A1D2E">编码体系</text>
+      <rect x="920" y="504" width="120" height="24" rx="6" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="980" y="521" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#1A1D2E">血缘溯源</text>
     </g>
     <g id="source-band">
-      <rect x="36" y="556" width="1034" height="76" rx="8" fill="#FFFFFF" stroke="#8EA0BC"/>
-      <text x="553" y="582" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" font-weight="800" fill="#344054">Data Sources</text>
-      <text x="553" y="614" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#536176">内部系统 / IoT 传感器 / 外部机构 / 伙伴运营方 / 公共数据 / 文档文件</text>
+      <rect x="36" y="556" width="1034" height="76" rx="8" fill="#FFFFFF" stroke="#545859"/>
+      <text x="553" y="582" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" font-weight="800" fill="#545859">Data Sources</text>
+      <text x="553" y="614" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#545859">内部系统 / IoT 传感器 / 外部机构 / 伙伴运营方 / 公共数据 / 文档文件</text>
     </g>
   </g>
 
   <g id="governance-rail">
-    <rect x="1100" y="24" width="144" height="608" rx="8" fill="#FFFFFF" stroke="#174EA6" stroke-width="1.5"/>
-    <rect x="1100" y="24" width="144" height="66" rx="8" fill="#174EA6"/>
+    <rect x="1100" y="24" width="144" height="608" rx="8" fill="#FFFFFF" stroke="#001BA6" stroke-width="1.5"/>
+    <rect x="1100" y="24" width="144" height="66" rx="8" fill="#001BA6"/>
     <text x="1172" y="54" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">Harness</text>
     <text x="1172" y="76" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">&amp; Audit</text>
-    <rect x="1120" y="126" width="104" height="62" rx="8" fill="#F8FBFF" stroke="#B8C7DA" stroke-dasharray="4,3"/>
-    <text x="1172" y="154" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#174EA6">访问控制</text>
-    <rect x="1120" y="216" width="104" height="62" rx="8" fill="#F8FBFF" stroke="#B8C7DA" stroke-dasharray="4,3"/>
-    <text x="1172" y="244" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#174EA6">合规策略</text>
-    <rect x="1120" y="306" width="104" height="62" rx="8" fill="#F8FBFF" stroke="#B8C7DA" stroke-dasharray="4,3"/>
-    <text x="1172" y="334" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#174EA6">监控观测</text>
-    <rect x="1120" y="396" width="104" height="62" rx="8" fill="#F8FBFF" stroke="#B8C7DA" stroke-dasharray="4,3"/>
-    <text x="1172" y="424" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#174EA6">审计追踪</text>
-    <rect x="1120" y="486" width="104" height="62" rx="8" fill="#F8FBFF" stroke="#B8C7DA" stroke-dasharray="4,3"/>
-    <text x="1172" y="514" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#174EA6">韧性备份</text>
+    <rect x="1120" y="126" width="104" height="62" rx="8" fill="#F4F6FB" stroke="#E4E7F4" stroke-dasharray="4,3"/>
+    <text x="1172" y="154" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#001BA6">访问控制</text>
+    <rect x="1120" y="216" width="104" height="62" rx="8" fill="#F4F6FB" stroke="#E4E7F4" stroke-dasharray="4,3"/>
+    <text x="1172" y="244" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#001BA6">合规策略</text>
+    <rect x="1120" y="306" width="104" height="62" rx="8" fill="#F4F6FB" stroke="#E4E7F4" stroke-dasharray="4,3"/>
+    <text x="1172" y="334" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#001BA6">监控观测</text>
+    <rect x="1120" y="396" width="104" height="62" rx="8" fill="#F4F6FB" stroke="#E4E7F4" stroke-dasharray="4,3"/>
+    <text x="1172" y="424" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#001BA6">审计追踪</text>
+    <rect x="1120" y="486" width="104" height="62" rx="8" fill="#F4F6FB" stroke="#E4E7F4" stroke-dasharray="4,3"/>
+    <text x="1172" y="514" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#001BA6">韧性备份</text>
   </g>
 
   <g id="footer">
-    <rect x="36" y="656" width="1208" height="34" rx="6" fill="#F8FBFF" stroke="#B8C7DA"/>
-    <text x="72" y="678" font-family="Microsoft YaHei" font-size="12" fill="#536176">模板规则：每一横层只表达一个职责；右侧治理栏贯穿全栈；模块标签短句化。</text>
+    <rect x="36" y="656" width="1208" height="34" rx="6" fill="#F4F6FB" stroke="#E4E7F4"/>
+    <text x="72" y="678" font-family="Microsoft YaHei" font-size="12" fill="#545859">模板规则：每一横层只表达一个职责；右侧治理栏贯穿全栈；模块标签短句化。</text>
   </g>
 </svg>

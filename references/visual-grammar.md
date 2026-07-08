@@ -57,6 +57,7 @@ Use these patterns for presentation-grade architecture infographics.
 - Use one primary brand color, one data blue, one operational green, one warning orange, one risk red, and neutral pale panels.
 - Color encodes role or risk. Do not color every card differently without meaning.
 - Dense pages need more white than color.
+- For Westwell-facing deliverables, override the generic semantic palette with the official blue/green system: Key Blue `#001BA6`, Transition Blue `#00B3FF`, Symbiosis Green `#00B700`, New-Intelligence Green `#00FF2D`, `#0084D4`, `#2CCCD3`, `#5BC2E7`, plus neutrals `#F4F6FB`, `#E4E7F4`, `#545859`, `#1A1D2E`. Avoid large orange/red/yellow/purple areas; express warning or risk through line weight, icons, dashed boundaries, labels, and intensity rather than off-brand fills.
 
 ## Template Patterns
 

@@ -1,6 +1,6 @@
 # Infographic Architect
 
-Codex skill for creating polished, editable architecture infographics for proposals, executive decks, product narratives, technical solutions, agent-driven systems, and one-stop Mermaid/diagram-to-infographic transformation.
+Codex skill for creating polished architecture infographics, generated architecture images, editable SVG diagrams, PPT-ready visuals, and one-stop Mermaid/diagram-to-infographic transformation.
 
 This repository is packaged as a Codex skill. The actual agent instructions live in [`SKILL.md`](./SKILL.md); this README is for humans who need to install, share, or update the skill.
 
@@ -10,6 +10,7 @@ Use this skill when a normal diagram is too plain and the output needs presentat
 
 - architecture overview diagrams
 - solution and presales infographics
+- high-polish imagegen architecture figures
 - multi-agent collaboration diagrams
 - command-center or situational-awareness concepts
 - event-bus and integration architecture
@@ -17,9 +18,17 @@ Use this skill when a normal diagram is too plain and the output needs presentat
 - Kubernetes and deployment topology
 - world-model, prediction, and risk-analysis diagrams
 - Mermaid or DOT diagrams inside documents that need to be understood and redrawn as high-grade visuals
-- flowcharts, swimlanes, sequence diagrams, timelines, roadmaps, Sankey charts, comparison charts, and other diagram-led PPT visuals
+- flowcharts, swimlanes, sequence diagrams, ER diagrams, timelines, roadmaps, Sankey charts, comparison charts, and other diagram-led PPT visuals
 
-The skill favors editable SVG templates so the output can be reused in PowerPoint, Keynote, Figma, or other slide workflows. Mermaid and DOT inputs are treated as semantic source material, not visual layouts to copy.
+The skill supports several output modes:
+
+- **Imagegen PNG/JPG:** high-polish generated visual or composition reference.
+- **SVG:** editable, deterministic architecture diagrams and chart pages.
+- **PPT/PPTX:** packaged slide or deck output using SVG/raster assets.
+- **Mermaid/DSL:** only when text-diffable source is explicitly requested.
+- **HTML:** interactive or embedded rich visuals.
+
+Mermaid and DOT inputs are treated as semantic source material, not visual layouts to copy.
 
 ## Installation
 
@@ -52,7 +61,11 @@ Chinese prompts work as well:
 用 infographic-architect 做一张多智能体协同架构图，适合放进售前方案 PPT。
 ```
 
-Codex should then load `SKILL.md`, understand the underlying structure and story, and either start from a reusable SVG template or create a new SVG layout.
+For a generated image first:
+
+```text
+用 infographic-architect 生一张智慧场馆人流管理总体架构图，先走 imagegen，后面再看要不要重画 SVG。
+```
 
 For Mermaid or DOT in a document, ask for transformation rather than raw rendering:
 
@@ -72,10 +85,21 @@ Reusable SVG skeletons are under [`assets/templates/`](./assets/templates/):
 | `layered-agent-platform.svg` | Executive platform architecture with workbench, reasoning, memory, data layers |
 | `event-bus-architecture.svg` | Events, APIs, service integration, audit ledger |
 | `k8s-deployment-topology.svg` | API gateway, Kubernetes, data stores, monitoring, backup, DR |
+| `command-center-scenario-overview.svg` | Scenario-driven command solution with sensing inputs, central world model, action outputs, and agent/value bands |
 
 Template selection guidance is in [`references/template-catalog.md`](./references/template-catalog.md).
 
 Diagram and Mermaid transformation guidance is in [`references/diagram-transformation.md`](./references/diagram-transformation.md).
+
+Imagegen prompt guidance is in [`references/imagegen-infographic.md`](./references/imagegen-infographic.md).
+
+Westwell brand-mode guidance is in [`references/westwell-branding.md`](./references/westwell-branding.md).
+
+## Westwell Brand Mode
+
+For Westwell-facing output, apply the official 2026 blue/green palette and typography rules from `westwell-brand`. Use Key Blue `#001BA6` as the main color, cyan/green accents, light-gray borders, and avoid large orange/red/yellow/purple fills.
+
+Logo placement should normally happen at the PPT/page layer, not inside reusable SVG templates.
 
 ## Quality Checks
 

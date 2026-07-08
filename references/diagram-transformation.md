@@ -17,7 +17,21 @@ The core behavior is one-stop transformation: understand the source structure, i
 2. Identify the message the visual should make obvious: mechanism, comparison, risk, sequence, dependency, ownership, or trend.
 3. Preserve true relationships, but redesign layout, grouping, labels, emphasis, and visual hierarchy.
 4. Apply presentation-grade infographic styling: clear title, semantic color, stable geometry, slide-safe spacing, and client-readable labels.
-5. Prefer editable SVG for PPT and presales work. Use PNG/HTML/DSL only when the requested channel benefits from that format.
+5. Choose output by deliverable: imagegen for high-polish raster concepts, SVG for editable exact diagrams, PPT/PPTX for packaged slide delivery, HTML for interactive output, and Mermaid/DSL only when the user asks for text source.
+
+## Diagram Vs Infographic Decision
+
+Use the diagram catalog to understand structure, not to choose a default rendering route. A normal diagram is acceptable only when the user needs a precise technical artifact. For presales, executive, or solution-framework work, upgrade the same structure into an infographic by adding:
+
+- a strong central semantic object, such as a digital-twin map, command hub, event bus, method loop, stack, or timeline spine
+- side rails for inputs, outputs, governance, or actors
+- value/result bands where the business message belongs
+- fewer but clearer labels, rewritten from source wording when needed
+- visual hierarchy that still works at slide-sorter size
+
+For complex architecture pages, compare against a reference image or generated composition before finalizing. If the SVG looks like boxes connected by arrows but the story is about a system operating in the real world, redraw around the scenario first, then reconnect the modules.
+
+Do not lose precision-oriented diagram capabilities. Flowcharts, sequence diagrams, ER diagrams, class diagrams, state machines, C4 views, swimlanes, and dataflow diagrams are still first-class outputs. The upgrade is visual hierarchy and storytelling, not replacing precise diagrams with vague generated art.
 
 ## Source Format Mapping
 
@@ -104,7 +118,9 @@ Do not call Mermaid or Graphviz just to inherit their default style. Interpret t
 
 | Output | Use When | Notes |
 | --- | --- | --- |
+| Imagegen PNG/JPG | user asks for 生图/生成图片, fast concept art, high-polish proposal image, or reference composition | visually strong but weaker for exact text and editability |
 | SVG | PPT, editable architecture slides, reusable templates | default for this skill |
+| PPT/PPTX | user asks for a slide or deck deliverable | compose slide-ready SVG/raster assets into PPT |
 | PNG | Markdown/report figure, quick preview, non-editable delivery | render from SVG/HTML and inspect actual pixels |
 | HTML | interactive/rich document embed | keep CSS/JS self-contained |
 | Mermaid/DSL | user explicitly asks for text source or diffable docs | preserve structure, accept less visual polish |
@@ -128,6 +144,7 @@ Do not call Mermaid or Graphviz just to inherit their default style. Interpret t
 | "一期二期三期怎么建设" | Roadmap or Gantt, depending on whether date precision matters |
 | "不同区域人流从入口到展厅的迁移路径" | Sankey or multi-flow convergence map |
 | "系统部署在 K8s 上，监控、备份、灾备怎么讲" | k8s-deployment-topology template |
+| "把文档里的 Mermaid 改成高级方案图" | Parse the Mermaid semantics, choose an infographic metaphor, optionally use a generated reference for composition, then redraw as editable SVG |
 
 ## Common Mistakes
 

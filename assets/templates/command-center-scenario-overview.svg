@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#001BA6"/></marker>
+    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#00B700"/></marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#00B3FF"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="640" y="46" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="30" font-weight="800" fill="#001BA6">智慧场馆人流管理总体架构</text>
+  <text x="640" y="78" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#545859">多源感知融合 · 数字孪生建模 · 多智能体研判 · 风险预警联动 · 指挥行动闭环</text>
+
+  <g id="left-inputs" font-family="Microsoft YaHei">
+    <rect x="34" y="112" width="206" height="432" rx="10" fill="#F4F6FB" stroke="#E4E7F4"/>
+    <rect x="34" y="112" width="206" height="34" rx="10" fill="#001BA6"/>
+    <text x="137" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">多源感知输入</text>
+    <g font-size="12" fill="#545859">
+      <rect x="58" y="174" width="158" height="50" rx="8" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="137" y="196" text-anchor="middle" font-size="14" font-weight="800" fill="#001BA6">CCTV 视频</text>
+      <text x="137" y="216" text-anchor="middle">密度 / 异常</text>
+      <rect x="58" y="244" width="158" height="50" rx="8" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="137" y="266" text-anchor="middle" font-size="14" font-weight="800" fill="#001BA6">闸机通行</text>
+      <text x="137" y="286" text-anchor="middle">进出计数 / 到达率</text>
+      <rect x="58" y="314" width="158" height="50" rx="8" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="137" y="336" text-anchor="middle" font-size="14" font-weight="800" fill="#001BA6">巡场采集</text>
+      <text x="137" y="356" text-anchor="middle">拍照 / 上报</text>
+      <rect x="58" y="384" width="158" height="50" rx="8" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="137" y="406" text-anchor="middle" font-size="14" font-weight="800" fill="#001BA6">三维拓扑</text>
+      <text x="137" y="426" text-anchor="middle">楼层 / 通道</text>
+      <rect x="58" y="454" width="158" height="50" rx="8" fill="#FFFFFF" stroke="#E4E7F4"/>
+      <text x="137" y="476" text-anchor="middle" font-size="14" font-weight="800" fill="#001BA6">展会方案</text>
+      <text x="137" y="496" text-anchor="middle">布局 / 计划</text>
+    </g>
+  </g>
+
+  <g id="center-world" font-family="Microsoft YaHei">
+    <rect x="282" y="112" width="684" height="432" rx="10" fill="#F4F6FB" stroke="#5BC2E7"/>
+    <text x="624" y="140" text-anchor="middle" font-size="20" font-weight="800" fill="#001BA6">场馆数字孪生与人流世界模型</text>
+    <g id="capabilities">
+      <rect x="310" y="164" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="366" y="188" text-anchor="middle" font-size="13" font-weight="800" fill="#00B700">空间拓扑</text>
+      <text x="366" y="207" text-anchor="middle" font-size="11" fill="#545859">楼层 / 通道</text>
+      <rect x="438" y="164" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="494" y="188" text-anchor="middle" font-size="13" font-weight="800" fill="#00B700">人群密度</text>
+      <text x="494" y="207" text-anchor="middle" font-size="11" fill="#545859">实时热力</text>
+      <rect x="566" y="164" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="622" y="188" text-anchor="middle" font-size="13" font-weight="800" fill="#00B700">时空预测</text>
+      <text x="622" y="207" text-anchor="middle" font-size="11" fill="#545859">到达 / 停留</text>
+      <rect x="694" y="164" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="750" y="188" text-anchor="middle" font-size="13" font-weight="800" fill="#00B3FF">风险评估</text>
+      <text x="750" y="207" text-anchor="middle" font-size="11" fill="#545859">瓶颈 / 冲突</text>
+      <rect x="822" y="164" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="878" y="188" text-anchor="middle" font-size="13" font-weight="800" fill="#00B700">情景推演</text>
+      <text x="878" y="207" text-anchor="middle" font-size="11" fill="#545859">方案效果</text>
+    </g>
+
+    <g id="venue-map">
+      <polygon points="354,420 438,260 820,260 902,420 820,482 438,482" fill="#FFFFFF" stroke="#E4E7F4" stroke-width="1.5"/>
+      <g stroke="#E4E7F4" stroke-width="1">
+        <line x1="414" y1="352" x2="842" y2="352"/>
+        <line x1="394" y1="392" x2="862" y2="392"/>
+        <line x1="438" y1="260" x2="438" y2="482"/>
+        <line x1="502" y1="260" x2="502" y2="482"/>
+        <line x1="566" y1="260" x2="566" y2="482"/>
+        <line x1="630" y1="260" x2="630" y2="482"/>
+        <line x1="694" y1="260" x2="694" y2="482"/>
+        <line x1="758" y1="260" x2="758" y2="482"/>
+        <line x1="820" y1="260" x2="820" y2="482"/>
+      </g>
+      <ellipse cx="510" cy="386" rx="130" ry="58" fill="#2CCCD3" opacity="0.18"/>
+      <ellipse cx="516" cy="384" rx="82" ry="38" fill="#00B3FF" opacity="0.38"/>
+      <ellipse cx="538" cy="376" rx="36" ry="20" fill="#00B700" opacity="0.52"/>
+      <ellipse cx="760" cy="374" rx="136" ry="62" fill="#2CCCD3" opacity="0.18"/>
+      <ellipse cx="766" cy="374" rx="92" ry="42" fill="#00B3FF" opacity="0.40"/>
+      <ellipse cx="798" cy="360" rx="42" ry="24" fill="#00B700" opacity="0.55"/>
+      <circle cx="628" cy="378" r="58" fill="#FFFFFF" stroke="#00B700" stroke-width="8"/>
+      <text x="628" y="370" text-anchor="middle" font-size="16" font-weight="800" fill="#001BA6">人流世界模型</text>
+      <text x="628" y="394" text-anchor="middle" font-size="13" font-weight="800" fill="#001BA6">AI 中心</text>
+      <rect x="454" y="286" width="46" height="22" rx="6" fill="#001BA6"/>
+      <text x="477" y="302" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">A 馆</text>
+      <rect x="764" y="286" width="46" height="22" rx="6" fill="#001BA6"/>
+      <text x="787" y="302" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">D 馆</text>
+      <rect x="388" y="446" width="46" height="22" rx="6" fill="#001BA6"/>
+      <text x="411" y="462" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">B 路</text>
+      <rect x="828" y="446" width="46" height="22" rx="6" fill="#001BA6"/>
+      <text x="851" y="462" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">D 路</text>
+      <g fill="#00B3FF">
+        <circle cx="538" cy="376" r="9"/>
+        <circle cx="798" cy="360" r="9"/>
+      </g>
+    </g>
+  </g>
+
+  <path d="M240 360 H270" stroke="#001BA6" stroke-width="3" fill="none" marker-end="url(#arrowBlue)"/>
+
+  <g id="right-actions" font-family="Microsoft YaHei">
+    <rect x="1018" y="112" width="228" height="432" rx="10" fill="#F4F6FB" stroke="#5BC2E7"/>
+    <rect x="1018" y="112" width="228" height="34" rx="10" fill="#00B3FF"/>
+    <text x="1132" y="136" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">指挥与行动输出</text>
+    <rect x="1046" y="174" width="172" height="54" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+    <text x="1132" y="197" text-anchor="middle" font-size="14" font-weight="800" fill="#00B3FF">风险告警</text>
+    <text x="1132" y="217" text-anchor="middle" font-size="11" fill="#545859">异常检测 / 分级告警</text>
+    <rect x="1046" y="246" width="172" height="54" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+    <text x="1132" y="269" text-anchor="middle" font-size="14" font-weight="800" fill="#00B3FF">疏散引导</text>
+    <text x="1132" y="289" text-anchor="middle" font-size="11" fill="#545859">路径建议 / 分流建议</text>
+    <rect x="1046" y="318" width="172" height="54" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+    <text x="1132" y="341" text-anchor="middle" font-size="14" font-weight="800" fill="#00B3FF">警力调度</text>
+    <text x="1132" y="361" text-anchor="middle" font-size="11" fill="#545859">布点建议 / 任务派发</text>
+    <rect x="1046" y="390" width="172" height="54" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+    <text x="1132" y="413" text-anchor="middle" font-size="14" font-weight="800" fill="#00B3FF">信息发布</text>
+    <text x="1132" y="433" text-anchor="middle" font-size="11" fill="#545859">屏幕 / 广播 / 语音</text>
+    <rect x="1046" y="462" width="172" height="54" rx="8" fill="#FFFFFF" stroke="#5BC2E7"/>
+    <text x="1132" y="485" text-anchor="middle" font-size="14" font-weight="800" fill="#00B3FF">记录审计</text>
+    <text x="1132" y="505" text-anchor="middle" font-size="11" fill="#545859">指令记录 / 效果评估</text>
+  </g>
+  <path d="M966 360 H1006" stroke="#00B3FF" stroke-width="3" fill="none" marker-end="url(#arrowOrange)"/>
+
+  <g id="agent-band" font-family="Microsoft YaHei">
+    <rect x="282" y="570" width="684" height="86" rx="10" fill="#F4F6FB" stroke="#5BC2E7"/>
+    <text x="624" y="594" text-anchor="middle" font-size="17" font-weight="800" fill="#001BA6">多智能体协同研判与执行</text>
+    <g font-size="12">
+      <rect x="320" y="616" width="92" height="28" rx="7" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="366" y="635" text-anchor="middle" fill="#00B700" font-weight="700">感知智能体</text>
+      <rect x="430" y="616" width="92" height="28" rx="7" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="476" y="635" text-anchor="middle" fill="#00B700" font-weight="700">理解智能体</text>
+      <rect x="540" y="616" width="92" height="28" rx="7" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="586" y="635" text-anchor="middle" fill="#00B700" font-weight="700">预测智能体</text>
+      <rect x="650" y="616" width="92" height="28" rx="7" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="696" y="635" text-anchor="middle" fill="#00B700" font-weight="700">风控智能体</text>
+      <rect x="760" y="616" width="92" height="28" rx="7" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="806" y="635" text-anchor="middle" fill="#00B700" font-weight="700">决策智能体</text>
+      <rect x="870" y="616" width="62" height="28" rx="7" fill="#FFFFFF" stroke="#5BC2E7"/>
+      <text x="901" y="635" text-anchor="middle" fill="#00B700" font-weight="700">执行</text>
+    </g>
+  </g>
+
+  <g id="value-strip" font-family="Microsoft YaHei">
+    <rect x="34" y="672" width="1212" height="34" rx="8" fill="#F4F6FB" stroke="#E4E7F4"/>
+    <text x="96" y="694" text-anchor="middle" font-size="13" font-weight="800" fill="#001BA6">价值成效</text>
+    <line x1="166" y1="678" x2="166" y2="700" stroke="#E4E7F4"/>
+    <text x="278" y="694" text-anchor="middle" font-size="12" fill="#545859">提升安全保障</text>
+    <line x1="386" y1="678" x2="386" y2="700" stroke="#E4E7F4"/>
+    <text x="498" y="694" text-anchor="middle" font-size="12" fill="#545859">优化参观体验</text>
+    <line x1="606" y1="678" x2="606" y2="700" stroke="#E4E7F4"/>
+    <text x="718" y="694" text-anchor="middle" font-size="12" fill="#545859">提高指挥效率</text>
+    <line x1="826" y1="678" x2="826" y2="700" stroke="#E4E7F4"/>
+    <text x="938" y="694" text-anchor="middle" font-size="12" fill="#545859">降低运营成本</text>
+    <line x1="1046" y1="678" x2="1046" y2="700" stroke="#E4E7F4"/>
+    <text x="1146" y="694" text-anchor="middle" font-size="12" fill="#545859">助力数据决策</text>
+  </g>
+</svg>
