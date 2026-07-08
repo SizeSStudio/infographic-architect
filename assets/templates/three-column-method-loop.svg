@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#1F5FBF"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#D98200"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#6B3A8E"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="header">
+    <text x="640" y="44" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="800" fill="#101828">方法论模板：调度、记忆与跨域复用</text>
+    <text x="640" y="72" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="15" fill="#536176">适合讲多智能体协作方法、工程化调度、人在环、跨域迁移</text>
+  </g>
+
+  <g id="left-decision-ladder">
+    <rect x="36" y="92" width="390" height="466" rx="8" fill="#F8FBFF" stroke="#9DB7DE"/>
+    <rect x="36" y="92" width="390" height="34" rx="8" fill="#EEF4FF" stroke="#9DB7DE"/>
+    <text x="231" y="116" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" font-weight="800" fill="#174EA6">四级决策路由</text>
+    <line x1="82" y1="146" x2="82" y2="500" stroke="#1F5FBF" stroke-width="2"/>
+    <g id="route-step-1">
+      <circle cx="82" cy="168" r="18" fill="#174EA6"/>
+      <text x="82" y="175" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">1</text>
+      <rect x="106" y="146" width="230" height="70" rx="8" fill="#FFFFFF" stroke="#1F5FBF"/>
+      <text x="148" y="174" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#174EA6">缓存命中</text>
+      <text x="148" y="198" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#536176">快速命中历史结果</text>
+      <rect x="356" y="154" width="54" height="54" rx="7" fill="#FFFFFF" stroke="#9DB7DE" stroke-dasharray="4,3"/>
+      <text x="383" y="178" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#174EA6">&lt;50ms</text>
+      <text x="383" y="196" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">响应</text>
+    </g>
+    <g id="route-step-2">
+      <circle cx="82" cy="258" r="18" fill="#174EA6"/>
+      <text x="82" y="265" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">2</text>
+      <rect x="106" y="236" width="230" height="70" rx="8" fill="#FFFFFF" stroke="#1F5FBF"/>
+      <text x="148" y="264" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#174EA6">学习策略</text>
+      <text x="148" y="288" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#536176">基于状态的最优决策</text>
+      <rect x="356" y="244" width="54" height="54" rx="7" fill="#FFFFFF" stroke="#9DB7DE" stroke-dasharray="4,3"/>
+      <text x="383" y="268" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#174EA6">&lt;300</text>
+      <text x="383" y="286" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">ms</text>
+    </g>
+    <g id="route-step-3">
+      <circle cx="82" cy="348" r="18" fill="#174EA6"/>
+      <text x="82" y="355" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">3</text>
+      <rect x="106" y="326" width="230" height="70" rx="8" fill="#FFFFFF" stroke="#1F5FBF"/>
+      <text x="148" y="354" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#174EA6">模板方案</text>
+      <text x="148" y="378" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#536176">复用可靠方案骨架</text>
+      <rect x="356" y="334" width="54" height="54" rx="7" fill="#FFFFFF" stroke="#9DB7DE" stroke-dasharray="4,3"/>
+      <text x="383" y="358" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#174EA6">&lt;5s</text>
+      <text x="383" y="376" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">生成</text>
+    </g>
+    <g id="route-step-4">
+      <circle cx="82" cy="438" r="18" fill="#174EA6"/>
+      <text x="82" y="445" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">4</text>
+      <rect x="106" y="416" width="230" height="70" rx="8" fill="#FFFFFF" stroke="#1F5FBF"/>
+      <text x="148" y="444" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#174EA6">专家校验</text>
+      <text x="148" y="468" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" fill="#536176">人工校验与兜底决策</text>
+      <rect x="356" y="424" width="54" height="54" rx="7" fill="#FFF7F5" stroke="#E05A47" stroke-dasharray="4,3"/>
+      <text x="383" y="448" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#E05A47">&lt;1s</text>
+      <text x="383" y="466" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#E05A47">兜底</text>
+    </g>
+    <rect x="62" y="514" width="338" height="28" rx="8" fill="#FFFFFF" stroke="#E05A47" stroke-dasharray="5,4"/>
+    <text x="231" y="534" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="13" font-weight="700" fill="#E05A47">异常或不确定时，触发升级至下一层</text>
+  </g>
+
+  <g id="center-memory-loop">
+    <rect x="442" y="92" width="396" height="466" rx="8" fill="#F8FFFD" stroke="#4E9A8F"/>
+    <rect x="442" y="92" width="396" height="34" rx="8" fill="#EEF9F7" stroke="#4E9A8F"/>
+    <text x="640" y="116" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" font-weight="800" fill="#006B5F">三级记忆 + 人在环</text>
+    <rect x="468" y="154" width="118" height="330" rx="8" fill="#FFFFFF" stroke="#4E9A8F" stroke-dasharray="4,3"/>
+    <text x="527" y="184" text-anchor="middle" font-family="Microsoft YaHei" font-size="16" font-weight="800" fill="#006B5F">三级记忆体系</text>
+    <rect x="486" y="210" width="82" height="68" rx="7" fill="#F8FFFD" stroke="#4E9A8F"/>
+    <text x="527" y="236" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#006B5F">长期记忆</text>
+    <text x="527" y="258" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">知识与经验</text>
+    <rect x="486" y="318" width="82" height="68" rx="7" fill="#F8FFFD" stroke="#4E9A8F"/>
+    <text x="527" y="344" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#006B5F">中期记忆</text>
+    <text x="527" y="366" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">任务与策略</text>
+    <rect x="486" y="410" width="82" height="58" rx="7" fill="#F8FFFD" stroke="#4E9A8F"/>
+    <text x="527" y="434" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#006B5F">任务记忆</text>
+    <text x="527" y="456" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">上下文</text>
+    <path d="M527 286 V310" stroke="#006B5F" stroke-width="2" marker-end="url(#arrowBlue)" fill="none"/>
+    <path d="M527 392 V404" stroke="#006B5F" stroke-width="2" marker-end="url(#arrowBlue)" fill="none"/>
+    <circle cx="688" cy="312" r="56" fill="#FFFFFF" stroke="#D98200" stroke-width="2"/>
+    <circle cx="688" cy="312" r="18" fill="#FFFFFF" stroke="#D98200" stroke-width="2"/>
+    <text x="688" y="402" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="800" fill="#D98200">人工始终确认</text>
+    <text x="688" y="426" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#536176">关键动作可中断、可回退、可接管</text>
+    <path d="M688 190 C770 212 784 330 720 386" fill="none" stroke="#D98200" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <path d="M656 386 C574 356 586 226 656 190" fill="none" stroke="#D98200" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="688" y="180" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#D98200">告警</text>
+    <text x="770" y="314" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#D98200">确认</text>
+    <text x="688" y="466" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#D98200">执行与留痕</text>
+  </g>
+
+  <g id="right-transfer-stack">
+    <rect x="854" y="92" width="390" height="466" rx="8" fill="#FFFCFF" stroke="#8E5AB5"/>
+    <rect x="854" y="92" width="390" height="34" rx="8" fill="#F7F1FF" stroke="#8E5AB5"/>
+    <text x="1049" y="116" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="19" font-weight="800" fill="#5F2B7F">跨域迁移架构</text>
+    <rect x="892" y="154" width="314" height="68" rx="8" fill="#FFFFFF" stroke="#8E5AB5"/>
+    <text x="1049" y="184" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="800" fill="#5F2B7F">零样本通用本体</text>
+    <text x="1049" y="208" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#536176">通用概念与关系建模</text>
+    <path d="M1049 224 V248" stroke="#8E5AB5" stroke-width="3" marker-end="url(#arrowPurple)" fill="none"/>
+    <rect x="892" y="254" width="314" height="68" rx="8" fill="#FFFFFF" stroke="#8E5AB5"/>
+    <text x="1049" y="284" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="800" fill="#5F2B7F">少样本记忆注入</text>
+    <text x="1049" y="308" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#536176">快速适配新场景</text>
+    <path d="M1049 324 V348" stroke="#8E5AB5" stroke-width="3" marker-end="url(#arrowPurple)" fill="none"/>
+    <rect x="892" y="354" width="314" height="68" rx="8" fill="#FFFFFF" stroke="#8E5AB5"/>
+    <text x="1049" y="384" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="800" fill="#5F2B7F">知识检索 / 微调增强</text>
+    <text x="1049" y="408" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#536176">检索知识，增强适配</text>
+    <rect x="890" y="446" width="318" height="76" rx="8" fill="#FFFFFF" stroke="#8E5AB5" stroke-dasharray="5,4"/>
+    <text x="1049" y="470" text-anchor="middle" font-family="Microsoft YaHei" font-size="15" font-weight="800" fill="#5F2B7F">跨域迁移路径</text>
+    <circle cx="948" cy="496" r="16" fill="#F7F1FF" stroke="#8E5AB5"/>
+    <circle cx="1015" cy="496" r="16" fill="#F7F1FF" stroke="#8E5AB5"/>
+    <circle cx="1082" cy="496" r="16" fill="#F7F1FF" stroke="#8E5AB5"/>
+    <circle cx="1149" cy="496" r="16" fill="#F7F1FF" stroke="#8E5AB5"/>
+    <path d="M966 496 H997 M1033 496 H1064 M1100 496 H1131" stroke="#8E5AB5" stroke-width="2" marker-end="url(#arrowPurple)" fill="none"/>
+  </g>
+
+  <g id="bottom-capabilities">
+    <rect x="36" y="584" width="1208" height="100" rx="8" fill="#F8FBFF" stroke="#B8C7DA"/>
+    <text x="640" y="613" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="20" font-weight="800" fill="#344054">工程底座能力</text>
+    <g id="capability-cards">
+      <rect x="64" y="634" width="154" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="141" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">图数据库</text>
+      <rect x="240" y="634" width="154" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="317" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">向量检索</text>
+      <rect x="416" y="634" width="154" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="493" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">时序图</text>
+      <rect x="592" y="634" width="154" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="669" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">数据流</text>
+      <rect x="768" y="634" width="154" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="845" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">模型跟踪</text>
+      <rect x="944" y="634" width="154" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="1021" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">规则兜底</text>
+      <rect x="1120" y="634" width="94" height="34" rx="6" fill="#FFFFFF" stroke="#B8C7DA"/>
+      <text x="1167" y="656" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#344054">语料工厂</text>
+    </g>
+  </g>
+</svg>

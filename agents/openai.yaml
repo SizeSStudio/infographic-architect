@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infographic Architect"
+  short_description: "Architecture infographic templates and QA"
+  default_prompt: "Use $infographic-architect to create a polished editable architecture infographic from this solution."

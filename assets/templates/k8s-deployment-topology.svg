@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#174EA6"/>
+    </marker>
+    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#167B73"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#B7791F"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <g id="clients">
+    <rect x="28" y="40" width="112" height="108" rx="8" fill="#FFFFFF" stroke="#174EA6" stroke-width="1.5"/>
+    <text x="84" y="70" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" font-weight="800" fill="#174EA6">Users</text>
+    <text x="84" y="92" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" font-weight="800" fill="#174EA6">&amp; Clients</text>
+    <text x="84" y="128" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#536176">Web / Mobile</text>
+    <rect x="28" y="180" width="112" height="108" rx="8" fill="#FFFFFF" stroke="#174EA6" stroke-width="1.5"/>
+    <text x="84" y="220" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" font-weight="800" fill="#174EA6">External</text>
+    <text x="84" y="242" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" font-weight="800" fill="#174EA6">Systems</text>
+  </g>
+
+  <g id="gateway">
+    <circle cx="210" cy="164" r="36" fill="#F8FBFF" stroke="#174EA6" stroke-width="2"/>
+    <text x="210" y="160" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" font-weight="800" fill="#174EA6">Load</text>
+    <text x="210" y="178" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" font-weight="800" fill="#174EA6">Balancer</text>
+    <path d="M140 94 H172 C188 94 188 130 196 132" stroke="#174EA6" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+    <path d="M140 234 H172 C188 234 188 198 196 196" stroke="#174EA6" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+    <rect x="282" y="22" width="548" height="110" rx="8" fill="#F8FBFF" stroke="#174EA6" stroke-width="1.5"/>
+    <rect x="282" y="22" width="548" height="32" rx="8" fill="#174EA6"/>
+    <text x="556" y="46" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">API Gateway</text>
+    <text x="370" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Security</text>
+    <text x="470" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Routing</text>
+    <text x="586" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">AuthN / AuthZ</text>
+    <text x="704" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Rate Limit</text>
+    <text x="800" y="90" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">API</text>
+    <path d="M246 164 H260 C274 164 274 90 282 90" stroke="#174EA6" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+    <path d="M556 132 V160" stroke="#174EA6" stroke-width="2" marker-end="url(#arrowBlue)" fill="none"/>
+  </g>
+
+  <g id="kubernetes-cluster">
+    <rect x="260" y="160" width="600" height="352" rx="10" fill="#F8FFFD" stroke="#167B73" stroke-width="2"/>
+    <rect x="260" y="160" width="600" height="34" rx="10" fill="#167B73"/>
+    <text x="560" y="185" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Kubernetes</text>
+    <rect x="282" y="214" width="205" height="178" rx="8" fill="#FFFFFF" stroke="#9ECBC5"/>
+    <text x="384" y="240" text-anchor="middle" font-family="Microsoft YaHei" font-size="16" font-weight="800" fill="#167B73">GPU Node Pool</text>
+    <rect x="304" y="260" width="48" height="56" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="328" y="330" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Node 1</text>
+    <rect x="374" y="260" width="48" height="56" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="398" y="330" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Node 2</text>
+    <rect x="444" y="260" width="28" height="56" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="458" y="330" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">N</text>
+    <rect x="304" y="344" width="160" height="30" rx="6" fill="#F8FBFF" stroke="#B8C7DA"/>
+    <text x="384" y="360" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">AI 推理 / 仿真</text>
+    <text x="384" y="374" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">模型服务</text>
+    <rect x="500" y="214" width="215" height="178" rx="8" fill="#FFFFFF" stroke="#9ECBC5"/>
+    <text x="608" y="240" text-anchor="middle" font-family="Microsoft YaHei" font-size="16" font-weight="800" fill="#167B73">Service Pods</text>
+    <rect x="526" y="260" width="70" height="38" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="561" y="284" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Core</text>
+    <rect x="618" y="260" width="70" height="38" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="653" y="284" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Agent</text>
+    <rect x="526" y="320" width="70" height="38" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="561" y="344" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Portal</text>
+    <rect x="618" y="320" width="70" height="38" rx="6" fill="#F8FFFD" stroke="#167B73"/>
+    <text x="653" y="344" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Workflow</text>
+    <rect x="730" y="214" width="108" height="178" rx="8" fill="#FFFFFF" stroke="#9ECBC5"/>
+    <text x="784" y="240" text-anchor="middle" font-family="Microsoft YaHei" font-size="14" font-weight="800" fill="#167B73">K8s 服务</text>
+    <text x="784" y="270" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">服务发现</text>
+    <text x="784" y="300" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Config Mgmt</text>
+    <text x="784" y="330" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Auto Scaling</text>
+    <text x="784" y="360" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#101828">Secrets</text>
+    <rect x="282" y="420" width="556" height="58" rx="8" fill="#FFFFFF" stroke="#9ECBC5"/>
+    <text x="560" y="446" text-anchor="middle" font-family="Microsoft YaHei" font-size="15" font-weight="800" fill="#344054">Cluster Foundations</text>
+    <text x="560" y="468" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#536176">Container Runtime / CNI / Storage / RBAC / Observability Agent</text>
+  </g>
+
+  <g id="data-messaging">
+    <rect x="82" y="532" width="778" height="150" rx="10" fill="#F0F8ED" stroke="#2F7D32" stroke-width="2"/>
+    <rect x="82" y="532" width="778" height="34" rx="10" fill="#2F7D32"/>
+    <text x="471" y="557" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Data Stores &amp; Messaging</text>
+    <rect x="110" y="584" width="330" height="60" rx="8" fill="#FFFFFF" stroke="#9AC58E"/>
+    <text x="275" y="604" text-anchor="middle" font-family="Microsoft YaHei" font-size="15" font-weight="800" fill="#2F7D32">Data Stores</text>
+    <text x="275" y="628" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">DB / Cache / Search / TSDB / Object Storage</text>
+    <rect x="486" y="584" width="330" height="60" rx="8" fill="#FFFFFF" stroke="#9AC58E"/>
+    <text x="651" y="604" text-anchor="middle" font-family="Microsoft YaHei" font-size="15" font-weight="800" fill="#2F7D32">Kafka</text>
+    <text x="651" y="622" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Topics / Partitions</text>
+    <text x="651" y="640" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Stream / Schema Registry</text>
+    <rect x="110" y="654" width="706" height="18" rx="6" fill="#FFFFFF" stroke="#9AC58E"/>
+    <text x="463" y="668" text-anchor="middle" font-family="Microsoft YaHei" font-size="11" fill="#536176">跨可用区复制 / 多可用区部署 / 跨区域复制</text>
+  </g>
+
+  <g id="ops-rails">
+    <rect x="912" y="70" width="130" height="230" rx="8" fill="#FFFCFF" stroke="#6B3A8E" stroke-width="1.5"/>
+    <rect x="912" y="70" width="130" height="34" rx="8" fill="#6B3A8E"/>
+    <text x="977" y="94" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">Monitoring</text>
+    <text x="977" y="132" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Metrics</text>
+    <text x="977" y="166" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Logs</text>
+    <text x="977" y="200" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Traces</text>
+    <text x="977" y="234" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Alerts</text>
+    <text x="977" y="268" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Dashboards</text>
+    <rect x="912" y="334" width="130" height="230" rx="8" fill="#F8FBFF" stroke="#174EA6" stroke-width="1.5"/>
+    <rect x="912" y="334" width="130" height="34" rx="8" fill="#174EA6"/>
+    <text x="977" y="358" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">Backup</text>
+    <text x="977" y="396" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Snapshots</text>
+    <text x="977" y="430" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Config Backup</text>
+    <text x="977" y="464" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Database Backup</text>
+    <text x="977" y="498" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Object Backup</text>
+    <text x="977" y="532" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Retention Policy</text>
+    <path d="M860 290 H902" stroke="#167B73" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowTeal)" fill="none"/>
+    <path d="M860 596 H902" stroke="#167B73" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowTeal)" fill="none"/>
+  </g>
+
+  <g id="dr-site">
+    <rect x="1146" y="206" width="104" height="304" rx="8" fill="#FFF8F2" stroke="#B7791F" stroke-width="1.5"/>
+    <text x="1198" y="242" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20" font-weight="800" fill="#B7791F">DR Site</text>
+    <text x="1198" y="298" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">K8s Cluster</text>
+    <text x="1198" y="352" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">GPU Pool</text>
+    <text x="1198" y="406" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Data Stores</text>
+    <text x="1198" y="460" text-anchor="middle" font-family="Microsoft YaHei" font-size="12" fill="#101828">Kafka</text>
+    <path d="M1042 450 H1134" stroke="#B7791F" stroke-width="2" marker-end="url(#arrowGold)" fill="none"/>
+    <text x="1088" y="438" text-anchor="middle" font-family="Microsoft YaHei" font-size="13" fill="#B7791F">Failover</text>
+  </g>
+</svg>
