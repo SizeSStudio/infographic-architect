@@ -1,6 +1,6 @@
 # Infographic Architect
 
-Codex skill for creating polished architecture infographics, generated architecture images, editable SVG diagrams, PPT-ready visuals, and one-stop Mermaid/diagram-to-infographic transformation.
+Codex skill for creating relationship-first business infographics, editable architecture diagrams, PPT-ready visuals, and one-stop Mermaid/diagram-to-infographic transformation. It defines the semantic model first, then chooses the lightest medium that can preserve it accurately.
 
 This repository is packaged as a Codex skill. The actual agent instructions live in [`SKILL.md`](./SKILL.md); this README is for humans who need to install, share, or update the skill.
 
@@ -10,7 +10,7 @@ Use this skill when a normal diagram is too plain and the output needs presentat
 
 - architecture overview diagrams
 - solution and presales infographics
-- high-polish imagegen architecture figures
+- business-relationship, information-flow, authority, callback, and operating-loop diagrams
 - multi-agent collaboration diagrams
 - command-center or situational-awareness concepts
 - event-bus and integration architecture
@@ -20,11 +20,11 @@ Use this skill when a normal diagram is too plain and the output needs presentat
 - Mermaid or DOT diagrams inside documents that need to be understood and redrawn as high-grade visuals
 - flowcharts, swimlanes, sequence diagrams, ER diagrams, timelines, roadmaps, Sankey charts, comparison charts, and other diagram-led PPT visuals
 
-The skill supports several output modes:
+The skill supports several output modes. Relationship semantics and the main architecture must remain deterministic; generated imagery is an optional supporting layer, not a substitute for authored structure.
 
-- **Imagegen PNG/JPG:** high-polish generated visual or composition reference.
-- **SVG:** editable, deterministic architecture diagrams and chart pages.
+- **SVG:** default for editable, deterministic relationship, architecture, process, and chart pages.
 - **PPT/PPTX:** packaged slide or deck output using SVG/raster assets.
+- **Imagegen PNG/JPG:** optional spatial, illustrative, or explicitly raster layer after the semantic contract is fixed.
 - **Mermaid/DSL:** only when text-diffable source is explicitly requested.
 - **HTML:** interactive or embedded rich visuals.
 
@@ -61,10 +61,10 @@ Chinese prompts work as well:
 用 infographic-architect 做一张多智能体协同架构图，适合放进售前方案 PPT。
 ```
 
-For a generated image first:
+For a spatial or illustrative layer after the relationship structure is fixed:
 
 ```text
-用 infographic-architect 生一张智慧场馆人流管理总体架构图，先走 imagegen，后面再看要不要重画 SVG。
+用 infographic-architect 先定义智慧场馆人流管理的主体、信息流、权责和回路，用 SVG 画清主结构；如果空间场景本身是决策对象，再补一层 imagegen 场景底图。
 ```
 
 For Mermaid or DOT in a document, ask for transformation rather than raw rendering:
@@ -92,6 +92,8 @@ Template selection guidance is in [`references/template-catalog.md`](./reference
 Diagram and Mermaid transformation guidance is in [`references/diagram-transformation.md`](./references/diagram-transformation.md).
 
 Imagegen prompt guidance is in [`references/imagegen-infographic.md`](./references/imagegen-infographic.md).
+
+Presentation integration and final-medium QA guidance is in [`references/presentation-integration.md`](./references/presentation-integration.md).
 
 Westwell brand-mode guidance is in [`references/westwell-branding.md`](./references/westwell-branding.md).
 
@@ -130,11 +132,11 @@ When changing templates or references:
 
 1. Keep `SKILL.md` concise and move detailed guidance into `references/`.
 2. Keep SVG templates editable and presentation-safe at `1280x720`.
-3. For Mermaid/DOT support, preserve the principle: understand first, redraw second.
+3. Preserve the Relationship-First Gate: define actors, shared object, transfers, final authority, and callback or gap before choosing media.
 4. Run `python3 scripts/svg_infographic_lint.py assets/templates`.
 5. Render changed templates at full size and check for text overlap, line crossings, and cramped labels.
 6. Commit the changes and push to GitHub.
 
-## Access
+## Public Repository Boundary
 
-This repository is currently private. Add teammates as GitHub collaborators, or change repository visibility if the skill is safe to share publicly.
+This repository is public. Never commit customer or project evidence, internal QA artifacts, secrets, credentials, private operating language, or identifying examples. Keep reusable methods and generic templates here; keep sensitive project material in its governed internal workspace.
