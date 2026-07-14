@@ -34,10 +34,12 @@ Avoid approximate blues and large orange, red, yellow, purple, brown, or generic
 
 ## PPT Rules
 
+- These page-shell rules apply only when the infographic is explicitly `full-slide`.
 - Cover/section slides: dark Key Blue `#001BA6`, white title, cyan/green geometric accents.
 - Content slides: white/off-white background, top-left Key Blue title, small "Make a WELL Change" top-right when appropriate, bottom light-gray arc pattern if building full slides.
 - Keep the 2.3 cm left margin and 1 cm top margin clear on finished PPT pages.
 - Use official logo files from `westwell-brand/assets/` at the slide layer.
+- For `embedded-primary` and `supporting` assets, use a transparent component canvas and apply only palette, typography, icon, connector, and local-label rules. Exclude the slide title, logo, tagline, footer, page number, decorative page background, and page-level margins; the presentation shell owns them.
 
 ## Imagegen Prompt Add-On
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Infographic Architect"
-  short_description: "One-stop diagram-to-infographic transformation"
-  default_prompt: "Use $infographic-architect to understand this solution or Mermaid/DOT diagram and redraw it as a polished editable infographic."
+  short_description: "Design full-slide or embedded infographics"
+  default_prompt: "Use $infographic-architect to decide whether this visual should own the page or be embedded inside a composed page, then create the appropriate editable infographic asset."
